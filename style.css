@@ -273,48 +273,6 @@ img { max-width: 100%; display: block; }
 .service h3 { margin: 0 0 8px; color: var(--dark); }
 .service p { margin: 0; color: var(--muted); }
 
-/* 經歷 */
-.resume-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 56px;
-}
-.resume-head {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-size: 1.4rem;
-  color: var(--dark);
-  margin: 0 0 24px;
-}
-.resume-head i { color: var(--accent); }
-
-.timeline { border-left: 2px solid var(--border); padding-left: 28px; }
-.tl-item { position: relative; padding-bottom: 30px; }
-.tl-item:last-child { padding-bottom: 0; }
-.tl-item::before {
-  content: "";
-  position: absolute;
-  left: -36px;
-  top: 4px;
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: #fff;
-  border: 3px solid var(--accent);
-}
-.tl-date {
-  display: inline-block;
-  font-size: .82rem;
-  font-weight: 700;
-  color: #fff;
-  background: var(--accent);
-  padding: 1px 12px;
-  border-radius: 3px;
-}
-.tl-item h4 { margin: 8px 0 4px; font-size: 1.15rem; color: var(--dark); }
-.tl-item p { margin: 0; color: var(--muted); }
-
 /* 作品 */
 .work-grid {
   display: grid;
@@ -460,7 +418,7 @@ img { max-width: 100%; display: block; }
   .nav-links.open { max-height: 400px; }
   .nav-links a { padding: 14px 20px; border-top: 1px solid var(--border); }
 
-  .about-grid, .resume-grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
   .about-photo { max-width: 340px; margin: 0 auto; width: 100%; }
   .info-list { grid-template-columns: 1fr; }
   .section, .contact { padding: 72px 0; }

@@ -62,7 +62,7 @@ PROJECTS.forEach((p, i) => {
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // 其他區塊也加上淡入
-document.querySelectorAll(".section-title, .about-grid, .service, .resume-grid > div, .contact-item")
+document.querySelectorAll(".section-title, .about-grid, .service, .contact-item")
   .forEach(n => n.classList.add("reveal"));
 
 const revealer = new IntersectionObserver(entries => {
