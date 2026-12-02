@@ -7,7 +7,7 @@ const PROJECTS = [
     description: "專案簡介：這個專案解決了什麼問題、有什麼特色。",
     tags: ["Python", "標籤"],
     image: "",
-    repo: "https://github.com/你的帳號/專案一",
+    repo: "https://github.com/taroo123/專案一",
     demo: ""
   },
   {
@@ -15,7 +15,7 @@ const PROJECTS = [
     description: "專案簡介：這個專案解決了什麼問題、有什麼特色。",
     tags: ["JavaScript", "標籤"],
     image: "",
-    repo: "https://github.com/你的帳號/專案二",
+    repo: "https://github.com/taroo123/專案二",
     demo: ""
   },
   {
@@ -23,7 +23,7 @@ const PROJECTS = [
     description: "專案簡介：這個專案解決了什麼問題、有什麼特色。",
     tags: ["標籤"],
     image: "",
-    repo: "https://github.com/你的帳號/專案三",
+    repo: "https://github.com/taroo123/專案三",
     demo: ""
   },
   {
@@ -31,7 +31,7 @@ const PROJECTS = [
     description: "專案簡介：這個專案解決了什麼問題、有什麼特色。",
     tags: ["標籤"],
     image: "",
-    repo: "https://github.com/你的帳號/專案四",
+    repo: "https://github.com/taroo123/專案四",
     demo: ""
   }
 ];
