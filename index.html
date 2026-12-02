@@ -5,66 +5,185 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>作品集 | 你的名字</title>
   <meta name="description" content="個人作品集網站">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Sans+3:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
-
-  <header class="site-header">
-    <nav class="nav">
-      <a href="#top" class="logo gradient-text">你的名字</a>
-      <div class="nav-links">
-        <a href="#projects">作品</a>
-        <a href="#about">關於我</a>
-        <a href="#contact">聯絡</a>
-        <button id="theme-toggle" class="theme-toggle" aria-label="切換深淺色">◐</button>
-      </div>
-    </nav>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-user"></i></span>
+        <span>你的<b>名字</b></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="開啟選單"><i class="fa-solid fa-bars"></i></button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#resume">Resume</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <span class="badge"><span class="dot"></span>開放合作與工作機會</span>
-      <h1>Hi，我是<br><span class="gradient-text">你的名字</span></h1>
-      <p class="tagline">一句話介紹自己，例如：熱愛自動化與桌面工具的開發者。</p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">看作品 →</a>
-        <a href="https://github.com/你的帳號" class="btn" target="_blank" rel="noopener">GitHub</a>
+  <!-- 首頁：背景照片在 style.css 的 --hero-img 設定 -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="hand hero-hi">Hi，我是</p>
+      <h1 class="hero-name">你的名字</h1>
+      <p class="hand hero-role">軟體開發者 &amp; 自動化工具愛好者</p>
+      <div class="socials">
+        <a href="https://github.com/你的帳號" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:you@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
       </div>
-    </section>
+      <a href="#work" class="btn">查看作品</a>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="往下捲動"><i class="fa-solid fa-chevron-down"></i></a>
+  </section>
 
-    <section id="projects" class="section">
-      <div class="section-head reveal">
-        <span class="kicker gradient-text">Projects</span>
-        <h2>精選作品</h2>
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>About Me</h2>
+        <p>關於我</p>
       </div>
-      <div id="project-grid" class="grid"></div>
-    </section>
+      <div class="about-grid">
+        <div class="about-photo">
+          <!-- 換成自己的照片：<img src="images/me.jpg" alt="你的名字"> -->
+          <div class="avatar-placeholder"><i class="fa-solid fa-user"></i></div>
+        </div>
+        <div class="about-text">
+          <h3>嗨，我是 <span class="accent">你的名字</span></h3>
+          <p>在這裡寫一段自我介紹：你的背景、擅長的領域、做過什麼樣的專案、目前在學習什麼。兩到三段就很足夠。</p>
+          <ul class="info-list">
+            <li><span>姓名</span>你的名字</li>
+            <li><span>Email</span>you@example.com</li>
+            <li><span>所在地</span>台灣</li>
+            <li><span>GitHub</span>github.com/你的帳號</li>
+          </ul>
+          <a href="#" class="btn">下載履歷</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <section id="about" class="section">
-      <div class="section-head reveal">
-        <span class="kicker gradient-text">About</span>
-        <h2>關於我</h2>
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-title">
+        <h2>Services</h2>
+        <p>我能做什麼</p>
       </div>
-      <div class="glass reveal">
-        <p>在這裡寫一段自我介紹：背景、擅長的領域、正在學的東西。</p>
-        <ul class="skills">
-          <li>技能 1</li>
-          <li>技能 2</li>
-          <li>技能 3</li>
-          <li>技能 4</li>
-        </ul>
+      <div class="services-grid">
+        <div class="service">
+          <i class="fa-solid fa-code"></i>
+          <h3>技能一</h3>
+          <p>簡單描述這項技能或服務的內容。</p>
+        </div>
+        <div class="service">
+          <i class="fa-solid fa-robot"></i>
+          <h3>技能二</h3>
+          <p>簡單描述這項技能或服務的內容。</p>
+        </div>
+        <div class="service">
+          <i class="fa-solid fa-desktop"></i>
+          <h3>技能三</h3>
+          <p>簡單描述這項技能或服務的內容。</p>
+        </div>
+        <div class="service">
+          <i class="fa-solid fa-pen-nib"></i>
+          <h3>技能四</h3>
+          <p>簡單描述這項技能或服務的內容。</p>
+        </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="contact" class="section">
-      <div class="glass contact-card reveal">
-        <h3>有興趣合作？<span class="gradient-text">聊聊吧</span></h3>
-        <p>歡迎來信討論專案或工作機會。</p>
-        <a href="mailto:you@example.com" class="btn btn-primary">you@example.com</a>
+  <section id="resume" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Resume</h2>
+        <p>學歷與經歷</p>
       </div>
-    </section>
-  </main>
+      <div class="resume-grid">
+        <div>
+          <h3 class="resume-head"><i class="fa-solid fa-graduation-cap"></i>學歷</h3>
+          <div class="timeline">
+            <div class="tl-item">
+              <span class="tl-date">20XX – 20XX</span>
+              <h4>學校名稱</h4>
+              <p>科系 / 學位，簡短描述。</p>
+            </div>
+            <div class="tl-item">
+              <span class="tl-date">20XX – 20XX</span>
+              <h4>學校名稱</h4>
+              <p>科系 / 學位，簡短描述。</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="resume-head"><i class="fa-solid fa-briefcase"></i>經歷</h3>
+          <div class="timeline">
+            <div class="tl-item">
+              <span class="tl-date">20XX – 現在</span>
+              <h4>職稱 · 公司</h4>
+              <p>負責的工作內容與成果。</p>
+            </div>
+            <div class="tl-item">
+              <span class="tl-date">20XX – 20XX</span>
+              <h4>職稱 · 公司</h4>
+              <p>負責的工作內容與成果。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section section-alt">
+    <div class="container">
+      <div class="section-title">
+        <h2>My Work</h2>
+        <p>精選作品</p>
+      </div>
+      <div id="project-grid" class="work-grid"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-title light">
+        <h2>Contact</h2>
+        <p>有興趣合作？歡迎聯絡我</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <h4>Email</h4>
+          <a href="mailto:you@example.com">you@example.com</a>
+        </div>
+        <div class="contact-item">
+          <i class="fa-brands fa-github"></i>
+          <h4>GitHub</h4>
+          <a href="https://github.com/你的帳號" target="_blank" rel="noopener">github.com/你的帳號</a>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <h4>所在地</h4>
+          <span>台灣</span>
+        </div>
+      </div>
+      <div class="center">
+        <a href="mailto:you@example.com" class="btn">寄信給我</a>
+      </div>
+    </div>
+  </section>
 
   <footer class="footer">
     <p>© <span id="year"></span> 你的名字 · Built with GitHub Pages</p>
